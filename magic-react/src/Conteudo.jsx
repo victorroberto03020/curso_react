@@ -1,28 +1,21 @@
+import { useState } from 'react'
+import "./Conteudo.css"
+
 function Conteudo() {
+    const [artigo,setArtigo] = useState("")
 
-    function clicouNoBotao() {
-        alert("clicou no botão")
+    function cliqueNoBotao() {
+        setArtigo("Sou programador, trabalho 5 anos na area da tecnologia e tenho conhecimentos em outras tecnologias.")
     }
-
-    let clicouNoBotao2 = () => {
-        alert("clicou no botão 2")
-    }
-
+    
     return (
-        <main>
+        <main className='conteudo'>
             <h1>Meu nome é Victor</h1>
             <h3>Sou programador</h3>
-            <button onClick={
-                () => {
-                    alert("clicou no botão 3")
-                } 
-            } onMouseOut={
-                () => {
-                    alert("Mouse passou por cima")
-                }
-            }>
-                Clique aqui para mostrar seu nome
+            <button className='saiba-mais' onClick={cliqueNoBotao}>
+                    saiba mais
             </button>
+            <article>{artigo}</article>
         </main>
     )
 }
