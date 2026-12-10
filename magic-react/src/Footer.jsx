@@ -1,8 +1,10 @@
+import "./footer.css"
+
 function Footer() {
 
     return (
-        <footer>
-            <p>feito por Victor</p>
+        <footer className="conclusao">
+            <p>made by Victor</p>
         </footer>
     )
 }

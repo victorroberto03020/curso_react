@@ -6,8 +6,9 @@ function Header() {
         <header className='header'>
             <h1>Victor Roberto</h1>
             <ul className='links'>
-                <li><a href="https://google.com" target="_blank"> Google </a></li>
-                <li><a href="https://youtube.com" target="_blank"> Youtube </a></li>
+                <li><a href="" target="_blank"> Home </a></li>
+                <li><a href="" target="_blank"> About me </a></li>
+                <li><a href="" target="_blank"> Projects </a></li>
             </ul>
         </header>
     )
